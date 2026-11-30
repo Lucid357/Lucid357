@@ -2,7 +2,7 @@
 
 ### Electrical Energy Engineering Graduate 
 
-I'm a recent Electrical Energy Engineering graduate from **Cairo University**, interested in developing practical technology solutions at the intersection of software and engineering.
+I'm a fresh Electrical Energy Engineering graduate from **Cairo University** (2026), interested in developing practical technology solutions at the intersection of software and engineering.
 
 My experience includes hands-on development of IoT applications, bare-metal embedded systems, and hardware-software integration. I'm currently expanding my knowledge in Artificial Intelligence and Machine Learning, with a particular interest in applying them to real-world problems.
 
