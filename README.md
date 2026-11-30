@@ -80,8 +80,8 @@ I'm particularly interested in opportunities involving **AI, Software Engineerin
 
 ### Let's Connect
 
-- **LinkedIn:** - **LinkedIn:** ([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/ahmed-mabrouk-24493027b?utm_source=share_via&utm_content=profile&utm_medium=member_ios))
-- **Email:** ahmedmohamed7892@gmail.com
+- **LinkedIn:** [Ahmed Mabrouk](https://www.linkedin.com/in/ahmed-mabrouk-24493027b/)
+- **Email:** [ahmedmohamed7892@gmail.com](mailto:ahmedmohamed7892@gmail.com)
 - **GitHub:** [@Lucid357](https://github.com/Lucid357)
 
 ---
