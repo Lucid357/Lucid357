@@ -48,6 +48,7 @@ An IoT-based electricity monitoring system designed to provide real-time energy 
 My Part:
 - Implemented backend services using Node.js.
 - Integrated Firebase Realtime Database for storing and managing energy readings.
+- Wrote an ESP32 simulator to test the backend without hardware
 
 **Technologies:** C, ESP32, BL0939, Node.js, Firebase, React Native
 
